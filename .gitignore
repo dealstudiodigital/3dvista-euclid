@@ -1,0 +1,4 @@
+*.exe
+*.tar.bz2
+.DS_Store
+*.zip
